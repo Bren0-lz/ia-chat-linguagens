@@ -5,7 +5,12 @@
 ![Gemini](https://img.shields.io/badge/Vertex%20AI-Gemini%202.5-4285F4?logo=googlecloud&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram-bot-26A5E4?logo=telegram&logoColor=white)
 ![Testes](https://img.shields.io/badge/testes-offline%20%2B%20ao%20vivo-success)
-![Licença](https://img.shields.io/badge/Licen%C3%A7a-Todos%20os%20direitos%20reservados-red)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+> **English Summary:**  
+> **IAChat** is an open-source AI English tutor on Telegram built around a **"Code decides, LLM writes"** architecture. Deterministic JavaScript + PostgreSQL (14 migrations) control adaptive CEFR placement (A1–C2), a 60-topic curriculum, mastery checks, and anti-answer-leakage validation, while Gemini 2.5 (Vertex AI) and Whisper (Groq) power natural text and voice practice.  
+> **Quick offline verification (no API keys or DB needed):** `npm install && npm run gate`  
+> Key empirical reports: [`MEDICOES_professor_v8.md`](MEDICOES_professor_v8.md) (88% p90 latency reduction: 8.00s → 0.98s) · [`RELATORIO_DIAGNOSTICO_v8.md`](RELATORIO_DIAGNOSTICO_v8.md) (17/17 deterministic + 29 LLM behavioral tests).
 
 Um **tutor de inglês pessoal que vive dentro do Telegram**. O aluno conversa por texto ou áudio e
 o bot:
@@ -102,6 +107,11 @@ não por alteração no arquivo.
 
 As baterias ao vivo (`fluxos/_teststand/bateria_completa_*.js`, `jornada_usuario.js`) exigem n8n,
 PostgreSQL e credenciais de LLM, e não fazem parte do gate offline.
+
+## Licença / License
+
+Este projeto é distribuído sob a licença **MIT** — veja o arquivo [LICENSE](LICENSE) para detalhes.  
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ## Autor
 
