@@ -1,6 +1,7 @@
 {
   "name": "ia-chat-linguagens",
   "private": true,
+  "license": "MIT",
   "description": "IAChat — tutor de línguas via Telegram (n8n + Supabase + Groq)",
   "scripts": {
     "db:push": "dotenv -e .env -- node db/migrate.js",
